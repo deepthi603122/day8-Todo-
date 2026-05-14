@@ -1,0 +1,18 @@
+.todo{
+  background-color: plum;
+  border:1px solid black;
+  display:flex;
+  justify-content:space-between;
+  align-items: center;
+
+}
+
+
+.btn{
+  background-color: green;
+}
+
+
+.form{
+  margin:20px;
+}
